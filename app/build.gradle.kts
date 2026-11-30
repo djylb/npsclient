@@ -1,8 +1,8 @@
 import java.util.Properties
 
-val appVersionCode = 117
-val appVersionName = "1.4.6"
-val npsVersion = "0.35.6"
+val appVersionCode = 118
+val appVersionName = "1.4.7"
+val npsVersion = "0.35.7"
 val npcFileName = "libnpc.so"
 
 plugins {
